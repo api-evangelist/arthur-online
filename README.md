@@ -1,4 +1,4 @@
-# Arthur Online (arthur-online)
+# Arthur Online
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,377 +66,228 @@
 
 Arthur Online is a London-headquartered UK property management software platform, founded in 2008 and acquired by Aareon in January 2021, that gives letting agents, self-managing landlords, block and social housing managers, and student accommodation operators a cloud system of record for properties, units, tenancies, tenants, applicants, viewings, maintenance work orders, certificates, utilities and rental financials, with companion mobile apps for managers, tenants, contractors and owners. It sits in the middle of the UK residential lettings value chain: it is the agency-side operational system that pushes stock out to the Rightmove and Zoopla portals and pulls accounting into Xero and QuickBooks, rather than a listings marketplace or a data cooperative. Its API posture is unusually open for the sector but is not open data: the full Arthur API v2 reference is published without a login as a public Postman collection at developer.arthuronline.co.uk covering 324 documented requests across 16 resource areas, yet every call is tenant-scoped OAuth 2.0 Authorization Code plus an X-EntityID header, credentials are issued only from inside a paying Arthur account after contacting Arthur support, and no data is readable anonymously. There is no RESO posture at all — the United Kingdom has no MLS, no NAR, and no RESO Data Dictionary or Web API certification regime, so listings interoperability here is portal-to-CRM feeds rather than a certified machine-readable standard.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/arthur-online/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/arthur-online/refs/heads/main/apis.yml)
+**Areas:** Real Estate · United Kingdom · Property Management · PropTech · Rentals · Lettings · Tenancy · Maintenance · Property Listings · Social Housing · Student Housing · Block Management
 
-## Tags
+## Arthur Online on APIs.io
 
-- Real Estate
-- United Kingdom
-- Property Management
-- PropTech
-- Rentals
-- Lettings
-- Tenancy
-- Maintenance
-- Property Listings
-- Social Housing
-- Student Housing
-- Block Management
+Everything profiled for Arthur Online is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/arthur-online/](https://apis.io/providers/arthur-online/)** — or go straight to one of the APIs or properties below.
 
-## Timestamps
+### APIs (32)
 
-- **Created:** 2026-07-26
-- **Modified:** 2026-07-26
+- [Arthur Online Applicant API](https://apis.io/apis/arthur-online/arthur-online-applicant-api/) — The Applicant API from Arthur Online — 5 operation(s) for applicant.
+- [Arthur Online Applicants API](https://apis.io/apis/arthur-online/arthur-online-applicants-api/) — The Applicants API from Arthur Online — 4 operation(s) for applicants.
+- [Arthur Online Assets API](https://apis.io/apis/arthur-online/arthur-online-assets-api/) — The Assets API from Arthur Online — 7 operation(s) for assets.
+- [Arthur Online Assigned Managers API](https://apis.io/apis/arthur-online/arthur-online-assigned-managers-api/) — The Assigned Managers API from Arthur Online — 4 operation(s) for assigned managers.
+- [Arthur Online Certificates API](https://apis.io/apis/arthur-online/arthur-online-certificates-api/) — The Certificates API from Arthur Online — 5 operation(s) for certificates.
+- [Arthur Online Contractor Invoices API](https://apis.io/apis/arthur-online/arthur-online-contractor-invoices-api/) — The Contractor Invoices API from Arthur Online — 2 operation(s) for contractor invoices.
+- [Arthur Online Conversations API](https://apis.io/apis/arthur-online/arthur-online-conversations-api/) — The Conversations API from Arthur Online — 11 operation(s) for conversations.
+- [Arthur Online Credit Checks API](https://apis.io/apis/arthur-online/arthur-online-credit-checks-api/) — The Credit Checks API from Arthur Online — 1 operation(s) for credit checks.
+- [Arthur Online Entities API](https://apis.io/apis/arthur-online/arthur-online-entities-api/) — The Entities API from Arthur Online — 2 operation(s) for entities.
+- [Arthur Online General Information API](https://apis.io/apis/arthur-online/arthur-online-general-information-api/) — The General Information API from Arthur Online — 2 operation(s) for general information.
+- [Arthur Online Invite API](https://apis.io/apis/arthur-online/arthur-online-invite-api/) — The Invite API from Arthur Online — 1 operation(s) for invite.
+- [Arthur Online Messages API](https://apis.io/apis/arthur-online/arthur-online-messages-api/) — The Messages API from Arthur Online — 2 operation(s) for messages.
+- [Arthur Online Notes API](https://apis.io/apis/arthur-online/arthur-online-notes-api/) — The Notes API from Arthur Online — 12 operation(s) for notes.
+- [Arthur Online Offers API](https://apis.io/apis/arthur-online/arthur-online-offers-api/) — The Offers API from Arthur Online — 1 operation(s) for offers.
+- [Arthur Online Properties API](https://apis.io/apis/arthur-online/arthur-online-properties-api/) — The Properties API from Arthur Online — 2 operation(s) for properties.
+- [Arthur Online Property API](https://apis.io/apis/arthur-online/arthur-online-property-api/) — The Property API from Arthur Online — 1 operation(s) for property.
+- [Arthur Online Quotes API](https://apis.io/apis/arthur-online/arthur-online-quotes-api/) — The Quotes API from Arthur Online — 2 operation(s) for quotes.
+- [Arthur Online Readings API](https://apis.io/apis/arthur-online/arthur-online-readings-api/) — The Readings API from Arthur Online — 2 operation(s) for readings.
+- [Arthur Online Recurrings API](https://apis.io/apis/arthur-online/arthur-online-recurrings-api/) — The Recurrings API from Arthur Online — 2 operation(s) for recurrings.
+- [Arthur Online Register Deposit API](https://apis.io/apis/arthur-online/arthur-online-register-deposit-api/) — The Register Deposit API from Arthur Online — 1 operation(s) for register deposit.
+- [Arthur Online Subtasks API](https://apis.io/apis/arthur-online/arthur-online-subtasks-api/) — The Subtasks API from Arthur Online — 2 operation(s) for subtasks.
+- [Arthur Online Tags API](https://apis.io/apis/arthur-online/arthur-online-tags-api/) — The Tags API from Arthur Online — 21 operation(s) for tags.
+- [Arthur Online Task API](https://apis.io/apis/arthur-online/arthur-online-task-api/) — The Task API from Arthur Online — 3 operation(s) for task.
+- [Arthur Online Tasks API](https://apis.io/apis/arthur-online/arthur-online-tasks-api/) — The Tasks API from Arthur Online — 26 operation(s) for tasks.
+- [Arthur Online Tenancies API](https://apis.io/apis/arthur-online/arthur-online-tenancies-api/) — The Tenancies API from Arthur Online — 5 operation(s) for tenancies.
+- [Arthur Online Tenants API](https://apis.io/apis/arthur-online/arthur-online-tenants-api/) — The Tenants API from Arthur Online — 3 operation(s) for tenants.
+- [Arthur Online Transactions API](https://apis.io/apis/arthur-online/arthur-online-transactions-api/) — The Transactions API from Arthur Online — 6 operation(s) for transactions.
+- [Arthur Online Types API](https://apis.io/apis/arthur-online/arthur-online-types-api/) — The Types API from Arthur Online — 31 operation(s) for types.
+- [Arthur Online Units API](https://apis.io/apis/arthur-online/arthur-online-units-api/) — The Units API from Arthur Online — 3 operation(s) for units.
+- [Arthur Online Utilities API](https://apis.io/apis/arthur-online/arthur-online-utilities-api/) — The Utilities API from Arthur Online — 4 operation(s) for utilities.
+- [Arthur Online Viewings API](https://apis.io/apis/arthur-online/arthur-online-viewings-api/) — The Viewings API from Arthur Online — 5 operation(s) for viewings.
+- [Arthur Online Work Orders API](https://apis.io/apis/arthur-online/arthur-online-work-orders-api/) — The Work Orders API from Arthur Online — 29 operation(s) for work orders.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Arazzo workflows (3)
+
+Multi-step workflows that chain operations into a business task.
+
+- [Arthur Online - applicant to tenancy](https://apis.io/arazzos/arthur-online/arthur-online-applicant-to-tenancy/)
+- [Arthur Online - maintenance dispatch](https://apis.io/arazzos/arthur-online/arthur-online-maintenance-dispatch/)
+- [Arthur Online - onboard a property](https://apis.io/arazzos/arthur-online/arthur-online-onboard-property/)
 
-## APIs
+#### AsyncAPI (2)
 
-### Arthur Properties API
+Event-driven and webhook contracts.
 
-Property records and everything hung off a property in Arthur - assets, certificates, conversations, general information, notes, units, tenancies, tasks, work orders, utilities, transactions and tags. 20 documented paths across GET, POST, PUT and DELETE.
+- [Arthur Online Webhooks](https://apis.io/asyncapis/arthur-online/arthur-online-webhooks/)
+- [Arthur Online Webhooks](https://apis.io/asyncapis/arthur-online/arthur-online-webhooks-asyncapi/)
 
-- **Human URL:** [https://developer.arthuronline.co.uk/](https://developer.arthuronline.co.uk/)
-- **Base URL:** `https://api.arthuronline.co.uk/v2`
+#### Event channels (1)
 
-#### Tags
+Individual events and webhooks the provider emits.
 
-- Properties
-- Real Estate
-- Property Records
+- [/](https://apis.io/channels/arthur-online/arthurwebhook/)
 
-#### Properties
+#### MCP servers (1)
 
-- [Documentation](https://developer.arthuronline.co.uk/)
-- [API Reference](https://developer.arthuronline.co.uk/)
-- [Postman Collection](collections/arthur-online.postman_collection.json) — [Postman Collection 2.0](https://schema.getpostman.com/json/collection/v2.0.0/collection.json)
-- [Authentication](https://auth.arthuronline.co.uk/oauth/token)
-- [Webhooks](https://developer.arthuronline.co.uk/)
+Model Context Protocol servers that expose the API to agents.
 
-### Arthur Units API
+- [arthur-online](https://apis.io/servers/arthur-online/arthur-online/)
 
-Individual lettable units beneath a property, plus the unit-level assets, certificates, conversations, notes, viewings, tenancies, tasks, work orders, utilities, transactions and tags. 22 documented paths.
+#### Agentic access (1)
 
-- **Human URL:** [https://developer.arthuronline.co.uk/](https://developer.arthuronline.co.uk/)
-- **Base URL:** `https://api.arthuronline.co.uk/v2`
+Which operations an agent can call, which act, and which need a human in the loop.
 
-#### Tags
+- [Arthur Online Agentic Access](https://apis.io/agentic-access/arthur-online/arthur-online-agentic-access/)
 
-- Units
-- Real Estate
-- Inventory
+#### Vocabulary (1)
 
-#### Properties
+The provider's domain terms, defined.
 
-- [Documentation](https://developer.arthuronline.co.uk/)
-- [API Reference](https://developer.arthuronline.co.uk/)
-- [Postman Collection](collections/arthur-online.postman_collection.json) — [Postman Collection 2.0](https://schema.getpostman.com/json/collection/v2.0.0/collection.json)
-- [Authentication](https://auth.arthuronline.co.uk/oauth/token)
-- [Webhooks](https://developer.arthuronline.co.uk/)
+- [Arthur Online Vocabulary](https://apis.io/vocabularies/arthur-online/arthur-online-vocabulary/)
 
-### Arthur Tenancies API
+#### Collections (32)
 
-Tenancy agreements over a unit, including tenants on the tenancy, deposit registration, recurring charges, certificates, tasks, work orders, conversations, transactions, notes and tags. 21 documented paths.
+Postman and Open Collection request collections.
 
-- **Human URL:** [https://developer.arthuronline.co.uk/](https://developer.arthuronline.co.uk/)
-- **Base URL:** `https://api.arthuronline.co.uk/v2`
-
-#### Tags
-
-- Tenancies
-- Leases
-- Deposits
-
-#### Properties
-
-- [Documentation](https://developer.arthuronline.co.uk/)
-- [API Reference](https://developer.arthuronline.co.uk/)
-- [Postman Collection](collections/arthur-online.postman_collection.json) — [Postman Collection 2.0](https://schema.getpostman.com/json/collection/v2.0.0/collection.json)
-- [Authentication](https://auth.arthuronline.co.uk/oauth/token)
-- [Webhooks](https://developer.arthuronline.co.uk/)
-
-### Arthur Tenants API
-
-Tenant people records - list, view, create and update tenants, and invite a tenant into the Arthur tenant portal. 3 documented paths.
-
-- **Human URL:** [https://developer.arthuronline.co.uk/](https://developer.arthuronline.co.uk/)
-- **Base URL:** `https://api.arthuronline.co.uk/v2`
-
-#### Tags
-
-- Tenants
-- People
-- Occupancy
-
-#### Properties
-
-- [Documentation](https://developer.arthuronline.co.uk/)
-- [API Reference](https://developer.arthuronline.co.uk/)
-- [Postman Collection](collections/arthur-online.postman_collection.json) — [Postman Collection 2.0](https://schema.getpostman.com/json/collection/v2.0.0/collection.json)
-- [Authentication](https://auth.arthuronline.co.uk/oauth/token)
-- [Webhooks](https://developer.arthuronline.co.uk/)
-
-### Arthur Applicants API
-
-Prospective renters moving through the lettings funnel, including applicant status, credit checks, managers, assets, conversations, notes, tasks and tags. 15 documented paths.
-
-- **Human URL:** [https://developer.arthuronline.co.uk/](https://developer.arthuronline.co.uk/)
-- **Base URL:** `https://api.arthuronline.co.uk/v2`
-
-#### Tags
-
-- Applicants
-- Leasing
-- Credit Checks
-
-#### Properties
-
-- [Documentation](https://developer.arthuronline.co.uk/)
-- [API Reference](https://developer.arthuronline.co.uk/)
-- [Postman Collection](collections/arthur-online.postman_collection.json) — [Postman Collection 2.0](https://schema.getpostman.com/json/collection/v2.0.0/collection.json)
-- [Authentication](https://auth.arthuronline.co.uk/oauth/token)
-- [Webhooks](https://developer.arthuronline.co.uk/)
-
-### Arthur Viewings API
-
-Property and unit viewing appointments, the applicants attached to each viewing, assigned managers, conversations, notes and tags. 15 documented paths.
-
-- **Human URL:** [https://developer.arthuronline.co.uk/](https://developer.arthuronline.co.uk/)
-- **Base URL:** `https://api.arthuronline.co.uk/v2`
-
-#### Tags
-
-- Viewings
-- Leasing
-- Scheduling
-
-#### Properties
-
-- [Documentation](https://developer.arthuronline.co.uk/)
-- [API Reference](https://developer.arthuronline.co.uk/)
-- [Postman Collection](collections/arthur-online.postman_collection.json) — [Postman Collection 2.0](https://schema.getpostman.com/json/collection/v2.0.0/collection.json)
-- [Authentication](https://auth.arthuronline.co.uk/oauth/token)
-- [Webhooks](https://developer.arthuronline.co.uk/)
-
-### Arthur Maintenance API
-
-The largest surface in the API - tasks, subtasks, work orders, quotes and the contractor workflow around them. 45 documented paths.
-
-- **Human URL:** [https://developer.arthuronline.co.uk/](https://developer.arthuronline.co.uk/)
-- **Base URL:** `https://api.arthuronline.co.uk/v2`
-
-#### Tags
-
-- Maintenance
-- Work Orders
-- Contractors
-
-#### Properties
-
-- [Documentation](https://developer.arthuronline.co.uk/)
-- [API Reference](https://developer.arthuronline.co.uk/)
-- [Postman Collection](collections/arthur-online.postman_collection.json) — [Postman Collection 2.0](https://schema.getpostman.com/json/collection/v2.0.0/collection.json)
-- [Authentication](https://auth.arthuronline.co.uk/oauth/token)
-- [Webhooks](https://developer.arthuronline.co.uk/)
-
-### Arthur Financials API
-
-Rental financials - invoices, transactions, transaction payoff and recurring charges. Read and update only; no create operations are documented. 6 documented paths.
-
-- **Human URL:** [https://developer.arthuronline.co.uk/](https://developer.arthuronline.co.uk/)
-- **Base URL:** `https://api.arthuronline.co.uk/v2`
-
-#### Tags
-
-- Financials
-- Payments
-- Accounting
-
-#### Properties
-
-- [Documentation](https://developer.arthuronline.co.uk/)
-- [API Reference](https://developer.arthuronline.co.uk/)
-- [Postman Collection](collections/arthur-online.postman_collection.json) — [Postman Collection 2.0](https://schema.getpostman.com/json/collection/v2.0.0/collection.json)
-- [Authentication](https://auth.arthuronline.co.uk/oauth/token)
-- [Webhooks](https://developer.arthuronline.co.uk/)
-
-### Arthur Assets API
-
-Files and documents stored in Arthur and shared with owners, tenants and contractors. 2 documented paths.
-
-- **Human URL:** [https://developer.arthuronline.co.uk/](https://developer.arthuronline.co.uk/)
-- **Base URL:** `https://api.arthuronline.co.uk/v2`
-
-#### Tags
-
-- Assets
-- Documents
-- Files
-
-#### Properties
-
-- [Documentation](https://developer.arthuronline.co.uk/)
-- [API Reference](https://developer.arthuronline.co.uk/)
-- [Postman Collection](collections/arthur-online.postman_collection.json) — [Postman Collection 2.0](https://schema.getpostman.com/json/collection/v2.0.0/collection.json)
-- [Authentication](https://auth.arthuronline.co.uk/oauth/token)
-- [Webhooks](https://developer.arthuronline.co.uk/)
-
-### Arthur Utilities API
-
-Utility accounts attached to properties and units, and the meter readings recorded against them. 4 documented paths.
-
-- **Human URL:** [https://developer.arthuronline.co.uk/](https://developer.arthuronline.co.uk/)
-- **Base URL:** `https://api.arthuronline.co.uk/v2`
-
-#### Tags
-
-- Utilities
-- Meter Readings
-
-#### Properties
-
-- [Documentation](https://developer.arthuronline.co.uk/)
-- [API Reference](https://developer.arthuronline.co.uk/)
-- [Postman Collection](collections/arthur-online.postman_collection.json) — [Postman Collection 2.0](https://schema.getpostman.com/json/collection/v2.0.0/collection.json)
-- [Authentication](https://auth.arthuronline.co.uk/oauth/token)
-- [Webhooks](https://developer.arthuronline.co.uk/)
-
-### Arthur Certificates API
-
-Compliance certificates - gas safety, electrical, EPC and similar - with expiry tracking that also drives webhook events at 30 days, 7 days and on the day. 2 documented paths.
-
-- **Human URL:** [https://developer.arthuronline.co.uk/](https://developer.arthuronline.co.uk/)
-- **Base URL:** `https://api.arthuronline.co.uk/v2`
-
-#### Tags
-
-- Certificates
-- Compliance
-- Safety
-
-#### Properties
-
-- [Documentation](https://developer.arthuronline.co.uk/)
-- [API Reference](https://developer.arthuronline.co.uk/)
-- [Postman Collection](collections/arthur-online.postman_collection.json) — [Postman Collection 2.0](https://schema.getpostman.com/json/collection/v2.0.0/collection.json)
-- [Authentication](https://auth.arthuronline.co.uk/oauth/token)
-- [Webhooks](https://developer.arthuronline.co.uk/)
-
-### Arthur Entities API
-
-Arthur entities - the account boundary that every API call must name in the mandatory X-EntityID request header. 2 documented paths.
-
-- **Human URL:** [https://developer.arthuronline.co.uk/](https://developer.arthuronline.co.uk/)
-- **Base URL:** `https://api.arthuronline.co.uk/v2`
-
-#### Tags
-
-- Entities
-- Accounts
-- Multi-tenancy
-
-#### Properties
-
-- [Documentation](https://developer.arthuronline.co.uk/)
-- [API Reference](https://developer.arthuronline.co.uk/)
-- [Postman Collection](collections/arthur-online.postman_collection.json) — [Postman Collection 2.0](https://schema.getpostman.com/json/collection/v2.0.0/collection.json)
-- [Authentication](https://auth.arthuronline.co.uk/oauth/token)
-- [Webhooks](https://developer.arthuronline.co.uk/)
-
-### Arthur Conversations API
-
-Threaded conversations and messages between managers, tenants, owners and contractors, with attached assets. 4 documented paths.
-
-- **Human URL:** [https://developer.arthuronline.co.uk/](https://developer.arthuronline.co.uk/)
-- **Base URL:** `https://api.arthuronline.co.uk/v2`
-
-#### Tags
-
-- Conversations
-- Messaging
-- Communications
-
-#### Properties
-
-- [Documentation](https://developer.arthuronline.co.uk/)
-- [API Reference](https://developer.arthuronline.co.uk/)
-- [Postman Collection](collections/arthur-online.postman_collection.json) — [Postman Collection 2.0](https://schema.getpostman.com/json/collection/v2.0.0/collection.json)
-- [Authentication](https://auth.arthuronline.co.uk/oauth/token)
-- [Webhooks](https://developer.arthuronline.co.uk/)
-
-### Arthur Tags API
-
-Cross-cutting tags applied to properties, units, tenancies, applicants, viewings and notes, with tag and untag operations on each resource. 2 documented paths.
-
-- **Human URL:** [https://developer.arthuronline.co.uk/](https://developer.arthuronline.co.uk/)
-- **Base URL:** `https://api.arthuronline.co.uk/v2`
-
-#### Tags
-
-- Tags
-- Classification
-
-#### Properties
-
-- [Documentation](https://developer.arthuronline.co.uk/)
-- [API Reference](https://developer.arthuronline.co.uk/)
-- [Postman Collection](collections/arthur-online.postman_collection.json) — [Postman Collection 2.0](https://schema.getpostman.com/json/collection/v2.0.0/collection.json)
-- [Authentication](https://auth.arthuronline.co.uk/oauth/token)
-- [Webhooks](https://developer.arthuronline.co.uk/)
-
-### Arthur Notes API
-
-Free-text notes recorded against any Arthur resource, with their own tagging operations. 5 documented paths.
-
-- **Human URL:** [https://developer.arthuronline.co.uk/](https://developer.arthuronline.co.uk/)
-- **Base URL:** `https://api.arthuronline.co.uk/v2`
-
-#### Tags
-
-- Notes
-- Annotations
-
-#### Properties
-
-- [Documentation](https://developer.arthuronline.co.uk/)
-- [API Reference](https://developer.arthuronline.co.uk/)
-- [Postman Collection](collections/arthur-online.postman_collection.json) — [Postman Collection 2.0](https://schema.getpostman.com/json/collection/v2.0.0/collection.json)
-- [Authentication](https://auth.arthuronline.co.uk/oauth/token)
-- [Webhooks](https://developer.arthuronline.co.uk/)
-
-### Arthur Types API
-
-Read-only reference vocabularies backing every enumerated field in Arthur - access detail types, applicant statuses and types, area types, asset types, certificate types, citizen types, contract types and 32 more. 39 documented GET paths.
-
-- **Human URL:** [https://developer.arthuronline.co.uk/](https://developer.arthuronline.co.uk/)
-- **Base URL:** `https://api.arthuronline.co.uk/v2`
-
-#### Tags
-
-- Types
-- Reference Data
-- Vocabulary
-
-#### Properties
-
-- [Documentation](https://developer.arthuronline.co.uk/)
-- [API Reference](https://developer.arthuronline.co.uk/)
-- [Postman Collection](collections/arthur-online.postman_collection.json) — [Postman Collection 2.0](https://schema.getpostman.com/json/collection/v2.0.0/collection.json)
-- [Authentication](https://auth.arthuronline.co.uk/oauth/token)
-- [Webhooks](https://developer.arthuronline.co.uk/)
-
-## Common Properties
+- [Arthur Applicants API](https://apis.io/collections/arthur-online/open-arthur-online-applicants/)
+- [Arthur Assets API](https://apis.io/collections/arthur-online/open-arthur-online-assets/)
+- [Arthur Certificates API](https://apis.io/collections/arthur-online/open-arthur-online-certificates/)
+- [Arthur Conversations API](https://apis.io/collections/arthur-online/open-arthur-online-conversations/)
+- [Arthur Entities API](https://apis.io/collections/arthur-online/open-arthur-online-entities/)
+- [Arthur Financials API](https://apis.io/collections/arthur-online/open-arthur-online-financials/)
+- [Arthur Maintenance API](https://apis.io/collections/arthur-online/open-arthur-online-maintenance/)
+- [Arthur Notes API](https://apis.io/collections/arthur-online/open-arthur-online-notes/)
+- [Arthur Properties API](https://apis.io/collections/arthur-online/open-arthur-online-properties/)
+- [Arthur Tags API](https://apis.io/collections/arthur-online/open-arthur-online-tags/)
+- [Arthur Tenancies API](https://apis.io/collections/arthur-online/open-arthur-online-tenancies/)
+- [Arthur Tenants API](https://apis.io/collections/arthur-online/open-arthur-online-tenants/)
+- [Arthur Types API](https://apis.io/collections/arthur-online/open-arthur-online-types/)
+- [Arthur Units API](https://apis.io/collections/arthur-online/open-arthur-online-units/)
+- [Arthur Utilities API](https://apis.io/collections/arthur-online/open-arthur-online-utilities/)
+- [Arthur Viewings API](https://apis.io/collections/arthur-online/open-arthur-online-viewings/)
+- [Arthur Applicants API](https://apis.io/collections/arthur-online/postman-arthur-online-applicants/)
+- [Arthur Assets API](https://apis.io/collections/arthur-online/postman-arthur-online-assets/)
+- [Arthur Certificates API](https://apis.io/collections/arthur-online/postman-arthur-online-certificates/)
+- [Arthur Conversations API](https://apis.io/collections/arthur-online/postman-arthur-online-conversations/)
+- [Arthur Entities API](https://apis.io/collections/arthur-online/postman-arthur-online-entities/)
+- [Arthur Financials API](https://apis.io/collections/arthur-online/postman-arthur-online-financials/)
+- [Arthur Maintenance API](https://apis.io/collections/arthur-online/postman-arthur-online-maintenance/)
+- [Arthur Notes API](https://apis.io/collections/arthur-online/postman-arthur-online-notes/)
+- [Arthur Properties API](https://apis.io/collections/arthur-online/postman-arthur-online-properties/)
+- …and 7 more published on APIs.io
+
+#### Overlays (16)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Arthur Online Applicants Overlay](https://apis.io/overlays/arthur-online/arthur-online-applicants-overlay/)
+- [Arthur Online Assets Overlay](https://apis.io/overlays/arthur-online/arthur-online-assets-overlay/)
+- [Arthur Online Certificates Overlay](https://apis.io/overlays/arthur-online/arthur-online-certificates-overlay/)
+- [Arthur Online Conversations Overlay](https://apis.io/overlays/arthur-online/arthur-online-conversations-overlay/)
+- [Arthur Online Entities Overlay](https://apis.io/overlays/arthur-online/arthur-online-entities-overlay/)
+- [Arthur Online Financials Overlay](https://apis.io/overlays/arthur-online/arthur-online-financials-overlay/)
+- [Arthur Online Maintenance Overlay](https://apis.io/overlays/arthur-online/arthur-online-maintenance-overlay/)
+- [Arthur Online Notes Overlay](https://apis.io/overlays/arthur-online/arthur-online-notes-overlay/)
+- [Arthur Online Properties Overlay](https://apis.io/overlays/arthur-online/arthur-online-properties-overlay/)
+- [Arthur Online Tags Overlay](https://apis.io/overlays/arthur-online/arthur-online-tags-overlay/)
+- [Arthur Online Tenancies Overlay](https://apis.io/overlays/arthur-online/arthur-online-tenancies-overlay/)
+- [Arthur Online Tenants Overlay](https://apis.io/overlays/arthur-online/arthur-online-tenants-overlay/)
+- [Arthur Online Types Overlay](https://apis.io/overlays/arthur-online/arthur-online-types-overlay/)
+- [Arthur Online Units Overlay](https://apis.io/overlays/arthur-online/arthur-online-units-overlay/)
+- [Arthur Online Utilities Overlay](https://apis.io/overlays/arthur-online/arthur-online-utilities-overlay/)
+- [Arthur Online Viewings Overlay](https://apis.io/overlays/arthur-online/arthur-online-viewings-overlay/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Arthur Online Authentication](https://apis.io/security/arthur-online/arthur-online-authentication/)
+- [Arthur Online Domain Security](https://apis.io/security/arthur-online/arthur-online-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Arthur Online Plans](https://apis.io/plans/arthur-online/arthur-online-plans/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Arthur Online Rate Limits](https://apis.io/rate-limits/arthur-online/arthur-online-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.arthuronline.co.uk/)
-- [Portal](https://developer.arthuronline.co.uk/)
 - [Documentation](https://developer.arthuronline.co.uk/)
-- [APIReference](https://developer.arthuronline.co.uk/)
-- [PostmanCollection](collections/arthur-online.postman_collection.json)
-- [Signup](https://www.arthuronline.co.uk/connect/arthur-api)
+- [Getting started](https://www.arthuronline.co.uk/connect/arthur-api)
+- [API reference](https://developer.arthuronline.co.uk/)
+- [Pricing](https://www.arthuronline.co.uk/pricing)
+- [Sign up](https://www.arthuronline.co.uk/connect/arthur-api)
 - [Support](https://support.arthuronline.co.uk/)
-- [Blog](https://www.arthuronline.co.uk/blog/)
-- [Integrations](https://www.arthuronline.co.uk/connect/)
-- [PrivacyPolicy](https://www.arthuronline.co.uk/privacy-policy/)
-- [TermsOfService](https://www.arthuronline.co.uk/terms-and-conditions/)
+- [Blog](https://www.arthuronline.co.uk/arthur-insight/blog)
+- [Terms of service](https://www.arthuronline.co.uk/legal/terms-and-conditions)
+- [Privacy policy](https://www.arthuronline.co.uk/legal/privacy-policy)
+- [GitHub](https://github.com/arthur-crm)
 
-## Maintainers
+## API Evangelist rating
 
-- Kin Lane — kin@apievangelist.com
+**Kin Score 48.1** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 78.6 |
+| Contract quality | 27.7 |
+| Contract governance | 8.3 |
+| Operational transparency | 31.6 |
+| Developer ergonomics | 63.7 |
+| Access clarity | 76.3 |
+
+**Agent readiness 39.6** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | negotiable (partial credit) |
+| Idempotency | — |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | yes |
+| Agent Skills | derived (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | documented (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 24.5** — Education & Research
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/arthur-online/](https://apis.io/providers/arthur-online/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Arthur Online: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/arthur-online/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
