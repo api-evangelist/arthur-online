@@ -75,37 +75,37 @@ Everything profiled for Arthur Online is published on APIs.io rather than in thi
 ### APIs (32)
 
 - [Arthur Online Applicant API](https://apis.io/apis/arthur-online/arthur-online-applicant-api/) — The Applicant API from Arthur Online — 5 operation(s) for applicant.
-- [Arthur Online Applicants API](https://apis.io/apis/arthur-online/arthur-online-applicants-api/) — The Applicants API from Arthur Online — 4 operation(s) for applicants.
-- [Arthur Online Assets API](https://apis.io/apis/arthur-online/arthur-online-assets-api/) — The Assets API from Arthur Online — 7 operation(s) for assets.
-- [Arthur Online Assigned Managers API](https://apis.io/apis/arthur-online/arthur-online-assigned-managers-api/) — The Assigned Managers API from Arthur Online — 4 operation(s) for assigned managers.
-- [Arthur Online Certificates API](https://apis.io/apis/arthur-online/arthur-online-certificates-api/) — The Certificates API from Arthur Online — 5 operation(s) for certificates.
 - [Arthur Online Contractor Invoices API](https://apis.io/apis/arthur-online/arthur-online-contractor-invoices-api/) — The Contractor Invoices API from Arthur Online — 2 operation(s) for contractor invoices.
-- [Arthur Online Conversations API](https://apis.io/apis/arthur-online/arthur-online-conversations-api/) — The Conversations API from Arthur Online — 11 operation(s) for conversations.
 - [Arthur Online Credit Checks API](https://apis.io/apis/arthur-online/arthur-online-credit-checks-api/) — The Credit Checks API from Arthur Online — 1 operation(s) for credit checks.
 - [Arthur Online Entities API](https://apis.io/apis/arthur-online/arthur-online-entities-api/) — The Entities API from Arthur Online — 2 operation(s) for entities.
-- [Arthur Online General Information API](https://apis.io/apis/arthur-online/arthur-online-general-information-api/) — The General Information API from Arthur Online — 2 operation(s) for general information.
 - [Arthur Online Invite API](https://apis.io/apis/arthur-online/arthur-online-invite-api/) — The Invite API from Arthur Online — 1 operation(s) for invite.
 - [Arthur Online Messages API](https://apis.io/apis/arthur-online/arthur-online-messages-api/) — The Messages API from Arthur Online — 2 operation(s) for messages.
-- [Arthur Online Notes API](https://apis.io/apis/arthur-online/arthur-online-notes-api/) — The Notes API from Arthur Online — 12 operation(s) for notes.
 - [Arthur Online Offers API](https://apis.io/apis/arthur-online/arthur-online-offers-api/) — The Offers API from Arthur Online — 1 operation(s) for offers.
 - [Arthur Online Properties API](https://apis.io/apis/arthur-online/arthur-online-properties-api/) — The Properties API from Arthur Online — 2 operation(s) for properties.
 - [Arthur Online Property API](https://apis.io/apis/arthur-online/arthur-online-property-api/) — The Property API from Arthur Online — 1 operation(s) for property.
 - [Arthur Online Quotes API](https://apis.io/apis/arthur-online/arthur-online-quotes-api/) — The Quotes API from Arthur Online — 2 operation(s) for quotes.
 - [Arthur Online Readings API](https://apis.io/apis/arthur-online/arthur-online-readings-api/) — The Readings API from Arthur Online — 2 operation(s) for readings.
-- [Arthur Online Recurrings API](https://apis.io/apis/arthur-online/arthur-online-recurrings-api/) — The Recurrings API from Arthur Online — 2 operation(s) for recurrings.
 - [Arthur Online Register Deposit API](https://apis.io/apis/arthur-online/arthur-online-register-deposit-api/) — The Register Deposit API from Arthur Online — 1 operation(s) for register deposit.
 - [Arthur Online Subtasks API](https://apis.io/apis/arthur-online/arthur-online-subtasks-api/) — The Subtasks API from Arthur Online — 2 operation(s) for subtasks.
-- [Arthur Online Tags API](https://apis.io/apis/arthur-online/arthur-online-tags-api/) — The Tags API from Arthur Online — 21 operation(s) for tags.
 - [Arthur Online Task API](https://apis.io/apis/arthur-online/arthur-online-task-api/) — The Task API from Arthur Online — 3 operation(s) for task.
-- [Arthur Online Tasks API](https://apis.io/apis/arthur-online/arthur-online-tasks-api/) — The Tasks API from Arthur Online — 26 operation(s) for tasks.
-- [Arthur Online Tenancies API](https://apis.io/apis/arthur-online/arthur-online-tenancies-api/) — The Tenancies API from Arthur Online — 5 operation(s) for tenancies.
-- [Arthur Online Tenants API](https://apis.io/apis/arthur-online/arthur-online-tenants-api/) — The Tenants API from Arthur Online — 3 operation(s) for tenants.
-- [Arthur Online Transactions API](https://apis.io/apis/arthur-online/arthur-online-transactions-api/) — The Transactions API from Arthur Online — 6 operation(s) for transactions.
 - [Arthur Online Types API](https://apis.io/apis/arthur-online/arthur-online-types-api/) — The Types API from Arthur Online — 31 operation(s) for types.
-- [Arthur Online Units API](https://apis.io/apis/arthur-online/arthur-online-units-api/) — The Units API from Arthur Online — 3 operation(s) for units.
-- [Arthur Online Utilities API](https://apis.io/apis/arthur-online/arthur-online-utilities-api/) — The Utilities API from Arthur Online — 4 operation(s) for utilities.
-- [Arthur Online Viewings API](https://apis.io/apis/arthur-online/arthur-online-viewings-api/) — The Viewings API from Arthur Online — 5 operation(s) for viewings.
-- [Arthur Online Work Orders API](https://apis.io/apis/arthur-online/arthur-online-work-orders-api/) — The Work Orders API from Arthur Online — 29 operation(s) for work orders.
+- [Arthur Online Applicants API](https://apis.io/apis/arthur-online/arthur-online-applicants-api/) — The Applicants API from Arthur Online, for applicants.
+- [Arthur Online Assets API](https://apis.io/apis/arthur-online/arthur-online-assets-api/) — The Assets API from Arthur Online, for assets.
+- [Arthur Online Assigned Managers API](https://apis.io/apis/arthur-online/arthur-online-assigned-managers-api/) — The Assigned Managers API from Arthur Online, for assigned managers.
+- [Arthur Online Certificates API](https://apis.io/apis/arthur-online/arthur-online-certificates-api/) — The Certificates API from Arthur Online, for certificates.
+- [Arthur Online Conversations API](https://apis.io/apis/arthur-online/arthur-online-conversations-api/) — The Conversations API from Arthur Online, for conversations.
+- [Arthur Online General Information API](https://apis.io/apis/arthur-online/arthur-online-general-information-api/) — The General Information API from Arthur Online, for general information.
+- [Arthur Online Notes API](https://apis.io/apis/arthur-online/arthur-online-notes-api/) — The Notes API from Arthur Online, for notes.
+- [Arthur Online Recurrings API](https://apis.io/apis/arthur-online/arthur-online-recurrings-api/) — The Recurrings API from Arthur Online, for recurrings.
+- [Arthur Online Tags API](https://apis.io/apis/arthur-online/arthur-online-tags-api/) — The Tags API from Arthur Online, for tags.
+- [Arthur Online Tasks API](https://apis.io/apis/arthur-online/arthur-online-tasks-api/) — The Tasks API from Arthur Online, for tasks.
+- [Arthur Online Tenancies API](https://apis.io/apis/arthur-online/arthur-online-tenancies-api/) — The Tenancies API from Arthur Online, for tenancies.
+- [Arthur Online Tenants API](https://apis.io/apis/arthur-online/arthur-online-tenants-api/) — The Tenants API from Arthur Online, for tenants.
+- [Arthur Online Transactions API](https://apis.io/apis/arthur-online/arthur-online-transactions-api/) — The Transactions API from Arthur Online, for transactions.
+- [Arthur Online Units API](https://apis.io/apis/arthur-online/arthur-online-units-api/) — The Units API from Arthur Online, for units.
+- [Arthur Online Utilities API](https://apis.io/apis/arthur-online/arthur-online-utilities-api/) — The Utilities API from Arthur Online, for utilities.
+- [Arthur Online Viewings API](https://apis.io/apis/arthur-online/arthur-online-viewings-api/) — The Viewings API from Arthur Online, for viewings.
+- [Arthur Online Work Orders API](https://apis.io/apis/arthur-online/arthur-online-work-orders-api/) — The Work Orders API from Arthur Online, for work orders.
 
 ### Published properties
 
@@ -143,6 +143,18 @@ Model Context Protocol servers that expose the API to agents.
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Arthur Online Agentic Access](https://apis.io/agentic-access/arthur-online/arthur-online-agentic-access/)
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [Pagination](https://apis.io/schemas/arthur-online/arthur-online-pagination/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Arthur Online Context](https://apis.io/jsonld/arthur-online/arthur-online-context/)
 
 #### Vocabulary (1)
 
@@ -202,6 +214,12 @@ OpenAPI overlays, including conversational phrasing for each operation.
 - [Arthur Online Utilities Overlay](https://apis.io/overlays/arthur-online/arthur-online-utilities-overlay/)
 - [Arthur Online Viewings Overlay](https://apis.io/overlays/arthur-online/arthur-online-viewings-overlay/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Arthur Online API Rules](https://apis.io/rules/arthur-online/arthur-online-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -209,17 +227,31 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Arthur Online Authentication](https://apis.io/security/arthur-online/arthur-online-authentication/)
 - [Arthur Online Domain Security](https://apis.io/security/arthur-online/arthur-online-domain-security/)
 
-#### Plans and pricing (1)
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Arthur Online Scopes](https://apis.io/scopes/arthur-online/arthur-online-scopes/)
+
+#### Plans and pricing (3)
 
 Published plans, tiers and prices.
 
 - [Arthur Online Plans](https://apis.io/plans/arthur-online/arthur-online-plans/)
+- [Arthur Online Plans Pricing](https://apis.io/plans/arthur-online/arthur-online-plans-pricing/)
+- [Arthur Online Price Estimates](https://apis.io/plans/arthur-online/arthur-online-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
 - [Arthur Online Rate Limits](https://apis.io/rate-limits/arthur-online/arthur-online-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Arthur Online Finops](https://apis.io/finops/arthur-online/arthur-online-finops/)
 
 ## Where to find this API
 
