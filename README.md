@@ -89,23 +89,23 @@ Everything profiled for Arthur Online is published on APIs.io rather than in thi
 - [Arthur Online Subtasks API](https://apis.io/apis/arthur-online/arthur-online-subtasks-api/) — The Subtasks API from Arthur Online — 2 operation(s) for subtasks.
 - [Arthur Online Task API](https://apis.io/apis/arthur-online/arthur-online-task-api/) — The Task API from Arthur Online — 3 operation(s) for task.
 - [Arthur Online Types API](https://apis.io/apis/arthur-online/arthur-online-types-api/) — The Types API from Arthur Online — 31 operation(s) for types.
-- [Arthur Online Applicants API](https://apis.io/apis/arthur-online/arthur-online-applicants-api/) — The Applicants API from Arthur Online, for applicants.
-- [Arthur Online Assets API](https://apis.io/apis/arthur-online/arthur-online-assets-api/) — The Assets API from Arthur Online, for assets.
-- [Arthur Online Assigned Managers API](https://apis.io/apis/arthur-online/arthur-online-assigned-managers-api/) — The Assigned Managers API from Arthur Online, for assigned managers.
-- [Arthur Online Certificates API](https://apis.io/apis/arthur-online/arthur-online-certificates-api/) — The Certificates API from Arthur Online, for certificates.
-- [Arthur Online Conversations API](https://apis.io/apis/arthur-online/arthur-online-conversations-api/) — The Conversations API from Arthur Online, for conversations.
-- [Arthur Online General Information API](https://apis.io/apis/arthur-online/arthur-online-general-information-api/) — The General Information API from Arthur Online, for general information.
-- [Arthur Online Notes API](https://apis.io/apis/arthur-online/arthur-online-notes-api/) — The Notes API from Arthur Online, for notes.
-- [Arthur Online Recurrings API](https://apis.io/apis/arthur-online/arthur-online-recurrings-api/) — The Recurrings API from Arthur Online, for recurrings.
-- [Arthur Online Tags API](https://apis.io/apis/arthur-online/arthur-online-tags-api/) — The Tags API from Arthur Online, for tags.
-- [Arthur Online Tasks API](https://apis.io/apis/arthur-online/arthur-online-tasks-api/) — The Tasks API from Arthur Online, for tasks.
-- [Arthur Online Tenancies API](https://apis.io/apis/arthur-online/arthur-online-tenancies-api/) — The Tenancies API from Arthur Online, for tenancies.
-- [Arthur Online Tenants API](https://apis.io/apis/arthur-online/arthur-online-tenants-api/) — The Tenants API from Arthur Online, for tenants.
-- [Arthur Online Transactions API](https://apis.io/apis/arthur-online/arthur-online-transactions-api/) — The Transactions API from Arthur Online, for transactions.
-- [Arthur Online Units API](https://apis.io/apis/arthur-online/arthur-online-units-api/) — The Units API from Arthur Online, for units.
-- [Arthur Online Utilities API](https://apis.io/apis/arthur-online/arthur-online-utilities-api/) — The Utilities API from Arthur Online, for utilities.
-- [Arthur Online Viewings API](https://apis.io/apis/arthur-online/arthur-online-viewings-api/) — The Viewings API from Arthur Online, for viewings.
-- [Arthur Online Work Orders API](https://apis.io/apis/arthur-online/arthur-online-work-orders-api/) — The Work Orders API from Arthur Online, for work orders.
+- [Arthur Online Applicants API](https://apis.io/apis/arthur-online/arthur-online-applicants-api/) — The Applicants API from Arthur Online — 4 operation(s) for applicants.
+- [Arthur Online Assets API](https://apis.io/apis/arthur-online/arthur-online-assets-api/) — The Assets API from Arthur Online — 7 operation(s) for assets.
+- [Arthur Online Assigned Managers API](https://apis.io/apis/arthur-online/arthur-online-assigned-managers-api/) — The Assigned Managers API from Arthur Online — 4 operation(s) for assigned managers.
+- [Arthur Online Certificates API](https://apis.io/apis/arthur-online/arthur-online-certificates-api/) — The Certificates API from Arthur Online — 5 operation(s) for certificates.
+- [Arthur Online Conversations API](https://apis.io/apis/arthur-online/arthur-online-conversations-api/) — The Conversations API from Arthur Online — 11 operation(s) for conversations.
+- [Arthur Online General Information API](https://apis.io/apis/arthur-online/arthur-online-general-information-api/) — The General Information API from Arthur Online — 2 operation(s) for general information.
+- [Arthur Online Notes API](https://apis.io/apis/arthur-online/arthur-online-notes-api/) — The Notes API from Arthur Online — 12 operation(s) for notes.
+- [Arthur Online Recurrings API](https://apis.io/apis/arthur-online/arthur-online-recurrings-api/) — The Recurrings API from Arthur Online — 2 operation(s) for recurrings.
+- [Arthur Online Tags API](https://apis.io/apis/arthur-online/arthur-online-tags-api/) — The Tags API from Arthur Online — 21 operation(s) for tags.
+- [Arthur Online Tasks API](https://apis.io/apis/arthur-online/arthur-online-tasks-api/) — The Tasks API from Arthur Online — 26 operation(s) for tasks.
+- [Arthur Online Tenancies API](https://apis.io/apis/arthur-online/arthur-online-tenancies-api/) — The Tenancies API from Arthur Online — 5 operation(s) for tenancies.
+- [Arthur Online Tenants API](https://apis.io/apis/arthur-online/arthur-online-tenants-api/) — The Tenants API from Arthur Online — 3 operation(s) for tenants.
+- [Arthur Online Transactions API](https://apis.io/apis/arthur-online/arthur-online-transactions-api/) — The Transactions API from Arthur Online — 6 operation(s) for transactions.
+- [Arthur Online Units API](https://apis.io/apis/arthur-online/arthur-online-units-api/) — The Units API from Arthur Online — 3 operation(s) for units.
+- [Arthur Online Utilities API](https://apis.io/apis/arthur-online/arthur-online-utilities-api/) — The Utilities API from Arthur Online — 4 operation(s) for utilities.
+- [Arthur Online Viewings API](https://apis.io/apis/arthur-online/arthur-online-viewings-api/) — The Viewings API from Arthur Online — 5 operation(s) for viewings.
+- [Arthur Online Work Orders API](https://apis.io/apis/arthur-online/arthur-online-work-orders-api/) — The Work Orders API from Arthur Online — 29 operation(s) for work orders.
 
 ### Published properties
 
@@ -271,18 +271,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 48.1** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 50.5** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 78.6 |
-| Contract quality | 27.7 |
-| Contract governance | 8.3 |
-| Operational transparency | 31.6 |
+| Contract quality | 29.4 |
+| Contract governance | 22.0 |
+| Operational transparency | 31.0 |
 | Developer ergonomics | 63.7 |
-| Access clarity | 76.3 |
+| Access clarity | 83.0 |
 
-**Agent readiness 39.6** — agent-ready (gated down from agent-native)
+**Agent readiness 41.5** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -292,10 +292,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | negotiable (partial credit) |
 | Idempotency | — |
-| Error Semantics | documented (partial credit) |
+| Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -307,8 +307,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 24.5** — Education & Research
+**Regulatory alignment 18.6** — Education & Research
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/arthur-online/](https://apis.io/providers/arthur-online/).
 
